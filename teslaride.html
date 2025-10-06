@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{ 
+        margin: 0;
+        padding:0;
+        box-sizing: border-box;
+    }
+    .section-one{
+        background-image: url(image1.avif);
+        background-position: center;
+        background-size: cover;
+        height: 100vh;
+    }
+    .section-two{
+        background-image: url(image5.avif);
+        background-position: center;
+        background-size: cover;
+        height: 100vh;
+    }
+    .section-three{
+        background-image: url(img3.avif);
+        background-position: center;
+        background-size: cover;
+        height: 80vh;
+    }
+    .section-four{
+        background-image: url(image7.avif);
+        background-position: center;
+        background-size: cover;
+        height: 90vh;
+    }
+    .section-five{
+        background-image: url(image8.avif);
+        background-position: center;
+        background-size: cover;
+        height: 90vh;
+    }
+    .section-six{
+        background-image: url(image9.avif);
+        background-position: center;
+        background-size: cover;
+        height: 90vh;
+    }
+    .section-seven{
+        background-image: url(image10.avif);
+        background-position: center;
+        background-size: cover;
+        height: 80vh;
+    }
+    .section-eight{
+        background-image: url(image11.avif);
+        background-position: center;
+        background-size: cover;
+        height: 80vh;
+    }
+    #navbar{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        color: white;
+        flex-wrap: wrap;
+        padding: 0 16px;
+    }
+    .list{
+        display: flex;
+        gap: 30px;
+        margin-top: 5px;
+        flex-wrap: wrap;
+    }
+    .icon{
+        margin-right: 16px;
+        margin-top: 8px;
+        display: flex;
+        gap: 20px;
+    }
+    .tesla{
+        margin-left: 0;
+        font-size: 1.5rem;
+    }
+    #we{
+        background-color: rgb(209, 182, 113);
+        padding: 10px;
+        gap: 30px;
+        position: sticky;
+        top: 0;
+        overflow: hidden;
+
+    }
+    #nav-last{
+        background-color: whitesmoke;
+        text-align: center;
+        bottom: 0;
+        position: sticky;
+        overflow: hidden;
+    }
+    .learn{
+        color: white;
+        background-color: black;
+        border-radius: 7px;
+        border: none;
+        padding: 6px;
+    }
+    .first-div{
+        text-align: center;
+        margin-top: 55px;
+
+    }
+    .model{
+        font-size: 60px;
+        color: white;
+    }
+
+    .text{
+        font-size: 25px;
+        color: white;
+    }
+    .order, .order-now, .learn-more, .learn-more-now {
+        width: 180px;
+        max-width: 90vw;
+        padding: 12px;
+        border-radius: 3px;
+        border: none;
+        color: white;
+        cursor: pointer;
+        font-size: 1rem;
+        margin-bottom: 10px;
+    }
+    .order {
+        background-color: rgb(74, 74, 255);
+    }
+    .order-now {
+        background-color: grey;
+        background-blend-mode: darken;
+    }
+    .order-now:hover{
+        background-color: white;
+        color: grey;
+        transition: 1s;
+    }
+    .learn-more {
+        background-color: whitesmoke;
+        color: black;
+    }
+    .learn-more-now {
+        background-color: grey;
+        color: white;
+    }
+    /* Responsive Styles */
+    @media (max-width: 900px) {
+        .model {
+            font-size: 2.2rem;
+        }
+        .text {
+            font-size: 1.1rem;
+        }
+        .first-div, .first-divx {
+            margin-top: 30px;
+            padding-top: 30px;
+        }
+        .second-divx, .second-divy, .sixth-div, .seventh-div {
+            padding-top: 80px;
+        }
+    }
+    @media (max-width: 600px) {
+        #navbar {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 10px;
+            padding: 0 4vw;
+        }
+        .list, .icon {
+            gap: 12px;
+            font-size: 0.95rem;
+        }
+        .tesla {
+            font-size: 1.2rem;
+        }
+        .model {
+            font-size: 1.3rem;
+        }
+        .text {
+            font-size: 1rem;
+        }
+        .order, .order-now, .learn-more, .learn-more-now {
+            width: 98vw;
+            max-width: 98vw;
+            font-size: 0.98rem;
+        }
+        .first-div, .first-divx {
+            margin-top: 10px;
+            padding-top: 10px;
+        }
+        .second-divx, .second-divy, .sixth-div, .seventh-div {
+            padding-top: 30px;
+        }
+        .last-nav {
+            flex-direction: column;
+            gap: 2px;
+            font-size: 0.95rem;
+        }
+        .footer {
+            width: 100%;
+            font-size: 1rem;
+        }
+        .last-footer, .term {
+            font-size: 0.9rem;
+        }
+    }
+    .learn-more-now:hover{
+        background-color: white;
+        color: grey;
+        transition: 1s;
+    }
+    .second-div{
+        padding-top: 20px;
+    }
+    .first-divx{
+        text-align: center;
+        padding-top: 50px;
+    }
+    .second-divx{
+        padding-top: 300px;
+    }
+    .second-divy{
+        padding-top: 250px;
+    }
+    .sixth-div, .seventh-div{
+        padding-top: 190px;
+    }
+    .fifth-div, .eight-div{
+        text-align: center;
+        padding-top: 50px;
+    }
+    .last-footer{
+        text-align: center;
+        font-size: 13px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        color: rgb(108, 106, 106);
+    }
+    .term{
+        text-align: center;
+        font-size: 13px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        color: rgb(62, 58, 58);
+    }
+    .last-nav{
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        font-size: 13px;
+        font-weight: bold;
+        color: rgb(108, 106, 106);
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+    .footer{
+       padding: 8px 20px;
+       margin-top: 15px;
+       margin-bottom: 15px;
+    }
+</style>
+<body>
+    <nav id="we">
+       <center>
+        <b>We're Celebrating Earth Day.</b> <button class="learn"><b>learn more</b></button></center>
+    </nav>
+    <section class="section-one">
+        <nav id="navbar">
+            <h1 class="tesla">T E S L A</h1>
+            <div class="list">
+                <p>Vehicles</p>
+                <p>Energy</p>
+                <p>Charging</p>
+                <p>Discover</p>
+                <p>Shop</p>
+            </div>
+            <div class="icon">
+                <p>❔</p>
+                <p>🏐</p>
+                <p>🙍</p>            
+            </div>
+        </nav>
+       <div class="first-div">
+        <p><b class="model">MODEL Y</b><br><br>
+         <b class="text">Starting at $41,490 <br>
+            After $7,500 Federal Tax Credit</b></p>
+        <div class="second-div">
+            <button class="order"><b>Order now</b></button>
+        <button class="learn-more"><b>Learn more</b></button>
+        </div>
+       </div><br><br><br><br><br><br><br><br><br><br><br>
+
+       <div class="section-two">
+        <div class="first-divx">
+            <p><b class="model">Model X</b><br><br>
+             <b class="text">Free Supercharging Ending Soon</b></p>
+            <div class="second-divx">
+                <button class="order"><b>Order now</b></button>
+            <button class="learn-more"><b>Learn more</b></button>
+            </div>
+           </div>
+       </div>
+
+       <div class="section-three">
+        <div class="fifth-div">
+            <p><b class="model">特斯拉 </b><br><br>
+             <b class="text"><u>Lease From $779/mo</u></b></p>
+            <div class="sixth-div">
+                <button class="order-now"><b>Order now</b></button>
+            <button class="learn-more-now"><b>Learn more</b></button>
+            </div>
+           </div>
+       </div>
+
+       
+       <div class="section-four">
+        <div class="first-divx">
+            <p><b class="model">Model S </b><br><br>
+             <b class="text">Free Supercharging Ending Soon</b></p>
+            <div class="second-divy">
+                <button class="order"><b>Order now</b></button>
+            <button class="learn-more"><b>Learn more</b></button>
+            </div>
+           </div>
+       </div>
+
+       <div class="section-five">
+        <div class="first-divx">
+            <p><b class="model">Solar Panels</b><br><br>
+             <b class="text"><u>Schedule a Virtual Consultation</u></b></p>
+            <div class="second-divy">
+                <button class="order"><b>Order now</b></button>
+            <button class="learn-more"><b>Learn more</b></button>
+            </div>
+           </div>
+       </div>
+
+       <div class="section-six">
+        <div class="first-divx">
+            <p><b class="model">Solar Roof</b><br><br>
+             <b class="text">Produce Clean Energy From Your Roof</b></p>
+            <div class="second-divy">
+                <button class="order"><b>Order now</b></button>
+            <button class="learn-more"><b>Learn more</b></button>
+            </div>
+           </div>
+       </div>
+       
+       <div class="section-seven">
+        <div class="first-divx">
+            <p><b class="model">Powerwall</b></p>
+            <div class="second-divy">
+                <button class="order"><b>Order now</b></button>
+            <button class="learn-more"><b>Learn more</b></button>
+            </div>
+           </div>
+       </div>
+
+       <div class="section-eight">
+        <div class="first-divx">
+            <p><b class="model">Accessories</b></p>
+            <div class="second-divy">
+                <button class="order"><b>Shop now</b></button>
+            <!-- <button class="learn-more"><b>Learn more</b></button> -->
+            </div>
+           </div>
+       </div>
+       <h6 class="last-footer">
+        1 Before the Federal Tax Credit, Model Y Long Range AWD starts at $50,630. Price includes Destination and <br>
+        Order Fees but exclude taxes and other fees. Subject to change. Vehicle shown has upgrades that will <br>
+        increase the price. The $7,500 Federal Tax Credit is available to eligible buyers and subject to MSRP caps.<br>
+        Not all vehicles, customers or finance options will be eligible. <u class="term">Terms apply</u>.
+       </h6>
+
+       <div class="last-nav">
+            <p>Tesla © 2025</p>
+            <p>Privacy & Legal</p>
+            <p>Vehicle Recalls</p>
+            <p>Contact</p>
+            <p>News</p>
+            <p>Get Updates</p>
+            <p>Locations</p>
+            <p>Learn</p>
+       </div>
+
+       <nav id="nav-last">
+        <button class="footer"><b>☮ Schedule a Drive Today</b></button>
+       </nav>
+    </section>
+   
+</body>
+</html>
